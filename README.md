@@ -1,32 +1,8 @@
-<!-- PROJECT LOGO -->
+# ESP32 Logic Analyzer
 
-<br/>
-<p align="center">
-	<a href="https://github.com/davidedellagiustina/esp32-logic-analyzer">
-		<img src="imgs/logo.png" alt="Logo" height=80">
-	</a>
-	<h3 align="center">ESP32 Logic Analyzer</h3>
-	<p align="center">
-		<img src="https://img.shields.io/static/v1?label=version&message=1.0&color=blue" alt="v1.0">
-		<img src="https://img.shields.io/static/v1?label=license&message=cc-by-nc-sa&color=green" alt="cc-by-nc-sa">
-		<br/>
-		A very basic esp32-based logic analyzer capable of sampling digital signals at up to ~3.2MHz.
-		<br/>
-	</p>
-</p>
+A very basic esp32-based logic analyzer capable of sampling digital signals at up to ~3.2MHz.
 
-<p align="center">
-	<img src="imgs/sample.png" alt="Screenshot">
-</p>
-
-<!-- TABLE OF CONTENTS -->
-
-## Table of contents <!-- omit in toc -->
-
-- [About the project](#about-the-project)
-- [License](#license)
-
-<!-- ABOUT THE PROJECT -->
+![Screenshot](imgs/sample.png)
 
 ## About the project
 
