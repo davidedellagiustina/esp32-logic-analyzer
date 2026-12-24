@@ -1,6 +1,6 @@
-# ESP32 Logic Analyzer
+# ESP32 logic analyzer
 
-A very basic esp32-based logic analyzer capable of sampling digital signals at up to ~3.2MHz.
+A basic esp32-based logic analyzer capable of sampling digital signals at up to ~3.2MHz.
 
 ![Screenshot](imgs/sample.png)
 
